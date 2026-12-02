@@ -56,6 +56,17 @@
       "estado": "vigente"
     },
     {
+      "id": "SBO-RPAS26-045",
+      "nombre": "Sgto. My. Nelson Nicolas Sullcani Alcon",
+      "profesion": "Servidor Público Policial",
+      "uso": "Seguridad, vigilancia y seguimiento",
+      "drone": "Sin dron propio",
+      "curso": "Capacitación Técnica Especializada para Piloto de RPAS (Drones)",
+      "nivel": "Intermedio Avanzado",
+      "fecha_emision": "2026-03-18",
+      "estado": "vigente"
+    },
+    {
       "id": "SBO-RPAS26-046",
       "nombre": "Darwin Nela Panti Quito",
       "profesion": "Estudiante de 2do semestre de Diseño Gráfico",
@@ -92,17 +103,6 @@
       "id": "SBO-RPAS26-049",
       "nombre": "Sbtte. Rudy Wily Sejas Orellana",
       "profesion": "Oficial de Policía",
-      "uso": "Seguridad, vigilancia y seguimiento",
-      "drone": "Sin dron propio",
-      "curso": "Capacitación Técnica Especializada para Piloto de RPAS (Drones)",
-      "nivel": "Intermedio Avanzado",
-      "fecha_emision": "2026-03-18",
-      "estado": "vigente"
-    },
-    {
-      "id": "SBO-RPAS26-010",
-      "nombre": "Sgto. My. Nelson Nicolas Sullcani Alcon",
-      "profesion": "Servidor Público Policial",
       "uso": "Seguridad, vigilancia y seguimiento",
       "drone": "Sin dron propio",
       "curso": "Capacitación Técnica Especializada para Piloto de RPAS (Drones)",
