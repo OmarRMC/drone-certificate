@@ -56,6 +56,28 @@
       "estado": "vigente"
     },
     {
+      "id": "SBO-RPAS26-043",
+      "nombre": "Sarain Nela Panti Quito",
+      "profesion": "No especificado",
+      "uso": "No especificado",
+      "drone": "No especificado",
+      "curso": "Capacitación Técnica Especializada para Piloto de RPAS (Drones)",
+      "nivel": "Intermedio Avanzado",
+      "fecha_emision": "2026-03-18",
+      "estado": "vigente"
+    },
+    {
+      "id": "SBO-RPAS26-044",
+      "nombre": "Braulio Mamani Carrasco",
+      "profesion": "Audiovisual",
+      "uso": "No especificado",
+      "drone": "No especificado",
+      "curso": "Capacitación Técnica Especializada para Piloto de RPAS (Drones)",
+      "nivel": "Intermedio Avanzado",
+      "fecha_emision": "2026-03-18",
+      "estado": "vigente"
+    },
+    {
       "id": "SBO-RPAS26-045",
       "nombre": "Sgto. My. Nelson Nicolas Sullcani Alcon",
       "profesion": "Servidor Público Policial",
